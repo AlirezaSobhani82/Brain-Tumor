@@ -1,0 +1,5 @@
+train: D:\\My projects\\Brain Tumor\\train\\images
+val: D:\\My projects\\Brain Tumor\\val\\images
+
+nc: 1
+names: ["Suspicious area"]
